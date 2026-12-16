@@ -9,16 +9,26 @@
 
 Bangladesh · B.Sc. in Computer Science & Engineering (8th semester), Pundra University of Science & Technology
 
-[![Blog](https://img.shields.io/badge/Blog-meahadihasan.blog-0f766e?style=flat-square&logo=rss&logoColor=white)](https://meahadihasan.blog)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-meahadi-hasan)
-[![WordPress.org](https://img.shields.io/badge/WordPress.org-meahadi-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/meahadi)
-[![Kaggle](https://img.shields.io/badge/Kaggle-meahadihasan-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/meahadihasan)
-[![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/me.meahadihasan)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:meahadi.hasan24@gmail.com)
+<p align="center">
+  <a href="https://meahadihasan.blog"><img alt="Blog" src="https://img.shields.io/badge/Blog-0f766e?style=for-the-badge&logo=rss&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/md-meahadi-hasan"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://profiles.wordpress.org/meahadi"><img alt="WordPress.org" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" /></a>
+  <a href="https://www.kaggle.com/meahadihasan"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
+  <a href="https://www.facebook.com/me.meahadihasan"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="mailto:meahadi.hasan24@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 I build bilingual web applications for people who work in Bengali and English, apply computer vision to agricultural research, and contribute to WordPress localisation. I care about products that are complete, understandable and useful to real people — with clean interfaces, honest limits and privacy-conscious design.
 
-<sub>🧭 [Start here](#start-here) · [More live apps](#more-live-apps) · [Research & open source](#research--open-source) · [Selected highlights](#selected-highlights) · [What I work with](#what-i-work-with)</sub>
+<p align="center">
+  <strong>
+    🚀 <a href="#-start-here">Start here</a> &nbsp;·&nbsp;
+    🌐 <a href="#-more-live-apps">More live apps</a> &nbsp;·&nbsp;
+    🔬 <a href="#-research--open-source">Research &amp; open source</a> &nbsp;·&nbsp;
+    🏆 <a href="#-selected-highlights">Highlights</a> &nbsp;·&nbsp;
+    🛠️ <a href="#️-what-i-work-with">Skills</a>
+  </strong>
+</p>
 
 ## 🚀 Start here
 
