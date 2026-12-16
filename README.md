@@ -9,13 +9,18 @@
 
 Bangladesh · B.Sc. in Computer Science & Engineering (8th semester), Pundra University of Science & Technology
 
-[Blog](https://meahadihasan.blog) · [LinkedIn](https://www.linkedin.com/in/md-meahadi-hasan) · [WordPress.org](https://profiles.wordpress.org/meahadi) · [Kaggle](https://www.kaggle.com/meahadihasan) · [Facebook](https://www.facebook.com/me.meahadihasan) · [Email](mailto:meahadi.hasan24@gmail.com)
+[![Blog](https://img.shields.io/badge/Blog-meahadihasan.blog-0f766e?style=flat-square&logo=rss&logoColor=white)](https://meahadihasan.blog)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-meahadi-hasan)
+[![WordPress.org](https://img.shields.io/badge/WordPress.org-meahadi-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/meahadi)
+[![Kaggle](https://img.shields.io/badge/Kaggle-meahadihasan-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/meahadihasan)
+[![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/me.meahadihasan)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:meahadi.hasan24@gmail.com)
 
 I build bilingual web applications for people who work in Bengali and English, apply computer vision to agricultural research, and contribute to WordPress localisation. I care about products that are complete, understandable and useful to real people — with clean interfaces, honest limits and privacy-conscious design.
 
-<sub>[Start here](#start-here) · [More live apps](#more-live-apps) · [Research & open source](#research--open-source) · [Selected highlights](#selected-highlights) · [What I work with](#what-i-work-with)</sub>
+<sub>🧭 [Start here](#start-here) · [More live apps](#more-live-apps) · [Research & open source](#research--open-source) · [Selected highlights](#selected-highlights) · [What I work with](#what-i-work-with)</sub>
 
-## Start here
+## 🚀 Start here
 
 ### 📁 [FileForge BD](https://fileforge-bd.vercel.app)
 
@@ -38,41 +43,43 @@ A Bengali-first portal connected to my final-year thesis on deep-learning potato
 ![PotatoCare AI live status](https://img.shields.io/website?url=https%3A%2F%2Fpotatocare-ai.vercel.app&label=live&style=flat-square)  
 <sub>Deep Learning · Computer Vision · Research</sub>
 
-## More live apps
+## 🌐 More live apps
 
-- **[FileNova Studio](https://filenova-studio.vercel.app)** — bilingual browser workspace for PDF, image and document workflows, including batch processing.
-- **[ScamGuard BD](https://scamguard-bd.vercel.app)** — helps people spot warning signs in suspicious messages, links, screenshots and QR codes, in Bengali and English.
-- **[AstroByte Health Monitor](https://astrobyte-health-monitor.vercel.app)** — Team AstroByte's NASA Space Apps 2026 prototype with rule-based crew-health alerts from simulated readings.
-- **[DenaPawna](https://dena-paonabd.vercel.app)** — bilingual personal ledger for money and belongings lent, borrowed and returned.
-- **[FamilyNest BD](https://familynest-bd.vercel.app)** — shared household workspace for tasks, shopping, plans and finances.
-- **[Umrah Code Share](https://nusuk-umrah-codes.vercel.app)** — independent bilingual community tool for finding and sharing Nusuk Umrah invite codes.
+- 🗂️ **[FileNova Studio](https://filenova-studio.vercel.app)** — bilingual browser workspace for PDF, image and document workflows, including batch processing.
+- 🛡️ **[ScamGuard BD](https://scamguard-bd.vercel.app)** — helps people spot warning signs in suspicious messages, links, screenshots and QR codes, in Bengali and English.
+- 🛰️ **[AstroByte Health Monitor](https://astrobyte-health-monitor.vercel.app)** — Team AstroByte's NASA Space Apps 2026 prototype with rule-based crew-health alerts from simulated readings.
+- 📒 **[DenaPawna](https://dena-paonabd.vercel.app)** — bilingual personal ledger for money and belongings lent, borrowed and returned.
+- 🏠 **[FamilyNest BD](https://familynest-bd.vercel.app)** — shared household workspace for tasks, shopping, plans and finances.
+- 🕋 **[Umrah Code Share](https://nusuk-umrah-codes.vercel.app)** — independent bilingual community tool for finding and sharing Nusuk Umrah invite codes.
 
-## Research & open source
+## 🔬 Research & open source
 
-- **Potato leaf disease classification** — my undergraduate research studies how image source and field conditions affect classification of early blight, late blight and healthy potato leaves, using a hybrid custom CNN + VGG16 model. [Try PotatoCare AI](https://potatocare-ai.vercel.app)
-- **Shift-robust digit classification** — a published Kaggle notebook and reproducible evaluation of how one-pixel shifts affect handwritten digit recognition. [Kaggle profile](https://www.kaggle.com/meahadihasan)
-- **WordPress contribution** — Bengali localisation and Photo Directory contributions through the WordPress Credits Program; featured by WordCamp Central. [WordPress.org profile](https://profiles.wordpress.org/meahadi)
+- 🥔 **Potato leaf disease classification** — my undergraduate research studies how image source and field conditions affect classification of early blight, late blight and healthy potato leaves, using a hybrid custom CNN + VGG16 model. [Try PotatoCare AI](https://potatocare-ai.vercel.app)
+- 🔢 **Shift-robust digit classification** — a published Kaggle notebook and reproducible evaluation of how one-pixel shifts affect handwritten digit recognition. [Kaggle profile](https://www.kaggle.com/meahadihasan)
+- 🌍 **WordPress contribution** — Bengali localisation and Photo Directory contributions through the WordPress Credits Program; featured by WordCamp Central. [WordPress.org profile](https://profiles.wordpress.org/meahadi)
 
-## Selected highlights
+## 🏆 Selected highlights
 
-- **NASA Space Apps Challenge 2026** — Team Leader of **Team AstroByte**; completed the global submission and received the **Galactic Problem Solver** certificate.
-- **WordPress Credits** — completed November 2026; featured by **WordCamp Central** for Bengali translation and community contribution.
-- **Final-year thesis** — *Hybrid CNN-Based Potato Leaf Disease Classification Using Multi-Source Images and Field-Based Evaluation.*
+- 🚀 **NASA Space Apps Challenge 2026** — Team Leader of **Team AstroByte**; completed the global submission and received the **Galactic Problem Solver** certificate.
+- 🌐 **WordPress Credits** — completed November 2026; featured by **WordCamp Central** for Bengali translation and community contribution.
+- 🎓 **Final-year thesis** — *Hybrid CNN-Based Potato Leaf Disease Classification Using Multi-Source Images and Field-Based Evaluation.*
 
-## What I work with
+## 🛠️ What I work with
 
-- **Product development:** Next.js, React, TypeScript, JavaScript, Tailwind CSS
-- **Backend & data:** Node.js, Express, FastAPI, Flask, Supabase, PostgreSQL, Prisma
-- **AI & research:** Python, TensorFlow, Keras, OpenCV, scikit-learn, computer vision
-- **Mobile & testing:** Flutter, Dart, Playwright, Vitest, GitHub Actions
-- **Deployment & community:** Vercel, Git, GitHub, WordPress, Bengali localisation
+![Tech stack icons](https://skillicons.dev/icons?i=nextjs,react,ts,js,python,tailwind,postgres,vercel,git,github&theme=dark)
 
-## Current focus
+- 💻 **Product development:** Next.js, React, TypeScript, JavaScript, Tailwind CSS
+- 🗄️ **Backend & data:** Node.js, Express, FastAPI, Flask, Supabase, PostgreSQL, Prisma
+- 🤖 **AI & research:** Python, TensorFlow, Keras, OpenCV, scikit-learn, computer vision
+- 📱 **Mobile & testing:** Flutter, Dart, Playwright, Vitest, GitHub Actions
+- ☁️ **Deployment & community:** Vercel, Git, GitHub, WordPress, Bengali localisation
 
-- Completing my final-year thesis and improving PotatoCare AI
-- Making everyday web tools faster, clearer and more useful
-- Learning cybersecurity through authorised, hands-on lab work
+## 🎯 Current focus
 
-## Connect
+- 🎓 Completing my final-year thesis and improving PotatoCare AI
+- ⚡ Making everyday web tools faster, clearer and more useful
+- 🔐 Learning cybersecurity through authorised, hands-on lab work
+
+## 🤝 Connect
 
 [meahadihasan.blog](https://meahadihasan.blog) · [LinkedIn](https://www.linkedin.com/in/md-meahadi-hasan) · [WordPress.org](https://profiles.wordpress.org/meahadi) · [Kaggle](https://www.kaggle.com/meahadihasan) · [Facebook](https://www.facebook.com/me.meahadihasan) · [meahadi.hasan24@gmail.com](mailto:meahadi.hasan24@gmail.com)
