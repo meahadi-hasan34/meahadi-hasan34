@@ -56,8 +56,8 @@
       <text x="642" y="425" text-anchor="middle" fill="#a7f3d0">Cybersecurity</text>
     </g>
 
-    <text x="58" y="516" font-size="34" font-weight="650" fill="#e2e8f0">Practical products for</text>
-    <text x="58" y="562" font-size="34" font-weight="650" fill="#e2e8f0">people everywhere.</text>
+    <text x="58" y="516" font-size="34" font-weight="650" fill="#e2e8f0">Practical products that</text>
+    <text x="58" y="562" font-size="34" font-weight="650" fill="#e2e8f0">solve real-world problems.</text>
     <text x="58" y="626" font-size="22" font-weight="800" letter-spacing="3" fill="#94a3b8">BUILD · LEARN · SHIP</text>
   </g>
   <rect x="1" y="1" width="898" height="678" rx="41" fill="none" stroke="#fff" stroke-opacity="0.14"/>
