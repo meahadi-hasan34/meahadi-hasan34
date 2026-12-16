@@ -9,15 +9,17 @@
 
 Bangladesh · B.Sc. in Computer Science & Engineering (8th semester), Pundra University of Science & Technology
 
-[Blog](https://meahadihasan.blog) · [LinkedIn](https://www.linkedin.com/in/md-meahadi-hasan) · [Facebook](https://www.facebook.com/me.meahadihasan) · [Email](mailto:meahadi.hasan24@gmail.com)
+[Blog](https://meahadihasan.blog) · [LinkedIn](https://www.linkedin.com/in/md-meahadi-hasan) · [WordPress.org](https://profiles.wordpress.org/meahadi) · [Kaggle](https://www.kaggle.com/meahadihasan) · [Facebook](https://www.facebook.com/me.meahadihasan) · [Email](mailto:meahadi.hasan24@gmail.com)
 
-I care about products that are complete, understandable and useful to real people — with clean interfaces, honest limits and privacy-conscious design.
+I build bilingual web applications for people who work in Bengali and English, apply computer vision to agricultural research, and contribute to WordPress localisation. I care about products that are complete, understandable and useful to real people — with clean interfaces, honest limits and privacy-conscious design.
+
+<sub>[Start here](#start-here) · [More live apps](#more-live-apps) · [Research & open source](#research--open-source) · [Selected highlights](#selected-highlights) · [What I work with](#what-i-work-with)</sub>
 
 ## Start here
 
 ### 📁 [FileForge BD](https://fileforge-bd.vercel.app)
 
-A browser-based toolkit for PDF, image, font and document work, with AI enhancement and on-device processing wherever possible.
+A browser-based toolkit for PDF, image, font and document work — with Bengali and English OCR, Bijoy-to-Unicode conversion, AI enhancement and on-device processing wherever possible.
 
 ![FileForge BD live status](https://img.shields.io/website?url=https%3A%2F%2Ffileforge-bd.vercel.app&label=live&style=flat-square)  
 <sub>Next.js · React · TypeScript · Browser AI</sub>
@@ -36,18 +38,34 @@ A Bengali-first portal connected to my final-year thesis on deep-learning potato
 ![PotatoCare AI live status](https://img.shields.io/website?url=https%3A%2F%2Fpotatocare-ai.vercel.app&label=live&style=flat-square)  
 <sub>Deep Learning · Computer Vision · Research</sub>
 
+## More live apps
+
+- **[FileNova Studio](https://filenova-studio.vercel.app)** — bilingual browser workspace for PDF, image and document workflows, including batch processing.
+- **[ScamGuard BD](https://scamguard-bd.vercel.app)** — helps people spot warning signs in suspicious messages, links, screenshots and QR codes, in Bengali and English.
+- **[AstroByte Health Monitor](https://astrobyte-health-monitor.vercel.app)** — Team AstroByte's NASA Space Apps 2026 prototype with rule-based crew-health alerts from simulated readings.
+- **[DenaPawna](https://dena-paonabd.vercel.app)** — bilingual personal ledger for money and belongings lent, borrowed and returned.
+- **[FamilyNest BD](https://familynest-bd.vercel.app)** — shared household workspace for tasks, shopping, plans and finances.
+- **[Umrah Code Share](https://nusuk-umrah-codes.vercel.app)** — independent bilingual community tool for finding and sharing Nusuk Umrah invite codes.
+
+## Research & open source
+
+- **Potato leaf disease classification** — my undergraduate research studies how image source and field conditions affect classification of early blight, late blight and healthy potato leaves, using a hybrid custom CNN + VGG16 model. [Try PotatoCare AI](https://potatocare-ai.vercel.app)
+- **Shift-robust digit classification** — a published Kaggle notebook and reproducible evaluation of how one-pixel shifts affect handwritten digit recognition. [Kaggle profile](https://www.kaggle.com/meahadihasan)
+- **WordPress contribution** — Bengali localisation and Photo Directory contributions through the WordPress Credits Program; featured by WordCamp Central. [WordPress.org profile](https://profiles.wordpress.org/meahadi)
+
 ## Selected highlights
 
 - **NASA Space Apps Challenge 2026** — Team Leader of **Team AstroByte**; completed the global submission and received the **Galactic Problem Solver** certificate.
-- **WordPress Credits** — WordPress contributor featured by **WordCamp Central** for Bengali translation and community contribution.
+- **WordPress Credits** — completed November 2026; featured by **WordCamp Central** for Bengali translation and community contribution.
 - **Final-year thesis** — *Hybrid CNN-Based Potato Leaf Disease Classification Using Multi-Source Images and Field-Based Evaluation.*
 
 ## What I work with
 
-- **Product development:** Next.js, React, TypeScript, Tailwind CSS
-- **AI & research:** Python, deep learning, computer vision
-- **Data & deployment:** Supabase, PostgreSQL, Vercel
-- **Community:** WordPress, Bengali localisation, technical writing
+- **Product development:** Next.js, React, TypeScript, JavaScript, Tailwind CSS
+- **Backend & data:** Node.js, Express, FastAPI, Flask, Supabase, PostgreSQL, Prisma
+- **AI & research:** Python, TensorFlow, Keras, OpenCV, scikit-learn, computer vision
+- **Mobile & testing:** Flutter, Dart, Playwright, Vitest, GitHub Actions
+- **Deployment & community:** Vercel, Git, GitHub, WordPress, Bengali localisation
 
 ## Current focus
 
@@ -57,4 +75,4 @@ A Bengali-first portal connected to my final-year thesis on deep-learning potato
 
 ## Connect
 
-[meahadihasan.blog](https://meahadihasan.blog) · [LinkedIn](https://www.linkedin.com/in/md-meahadi-hasan) · [Facebook](https://www.facebook.com/me.meahadihasan) · [meahadi.hasan24@gmail.com](mailto:meahadi.hasan24@gmail.com)
+[meahadihasan.blog](https://meahadihasan.blog) · [LinkedIn](https://www.linkedin.com/in/md-meahadi-hasan) · [WordPress.org](https://profiles.wordpress.org/meahadi) · [Kaggle](https://www.kaggle.com/meahadihasan) · [Facebook](https://www.facebook.com/me.meahadihasan) · [meahadi.hasan24@gmail.com](mailto:meahadi.hasan24@gmail.com)
