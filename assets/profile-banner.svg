@@ -1,101 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
   <title id="title">Md. Meahadi Hasan — Technology Enthusiast</title>
-  <desc id="desc">AI, full-stack development and cybersecurity profile banner</desc>
+  <desc id="desc">AI, full-stack development and cybersecurity</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#030712"/>
-      <stop offset="0.48" stop-color="#0b1226"/>
+      <stop offset="0.55" stop-color="#0b1226"/>
       <stop offset="1" stop-color="#111827"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.52" stop-color="#818cf8"/>
+      <stop offset="0.55" stop-color="#818cf8"/>
       <stop offset="1" stop-color="#34d399"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+    <radialGradient id="cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/>
       <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.5"/>
+    <radialGradient id="violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.46"/>
       <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowGreen" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#34d399" stop-opacity="0.42"/>
-      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity="0.04"/>
     </pattern>
-    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.38"/>
-    </filter>
   </defs>
-
-  <rect width="1200" height="380" rx="34" fill="url(#bg)"/>
-  <rect width="1200" height="380" rx="34" fill="url(#grid)"/>
-
-  <circle cx="150" cy="54" r="230" fill="url(#glowCyan)">
-    <animate attributeName="cx" values="120;190;120" dur="11s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.72;1;0.72" dur="7s" repeatCount="indefinite"/>
+  <rect width="1200" height="420" rx="36" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="36" fill="url(#grid)"/>
+  <circle cx="150" cy="40" r="260" fill="url(#cyan)">
+    <animate attributeName="cx" values="120;190;120" dur="12s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1040" cy="70" r="270" fill="url(#glowViolet)">
-    <animate attributeName="cy" values="42;105;42" dur="13s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.66;0.98;0.66" dur="9s" repeatCount="indefinite"/>
+  <circle cx="1060" cy="90" r="300" fill="url(#violet)">
+    <animate attributeName="cy" values="60;125;60" dur="14s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="820" cy="360" r="250" fill="url(#glowGreen)">
-    <animate attributeName="cx" values="760;880;760" dur="15s" repeatCount="indefinite"/>
-  </circle>
-
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M54 318 C210 262 318 338 474 282 S770 196 1146 252" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.5" stroke-dasharray="7 12">
-      <animate attributeName="stroke-dashoffset" values="0;-190" dur="9s" repeatCount="indefinite"/>
-    </path>
-    <path d="M62 92 C240 150 392 54 596 112 S930 196 1138 92" stroke="#ffffff" stroke-width="1.4" stroke-opacity="0.16" stroke-dasharray="4 14">
-      <animate attributeName="stroke-dashoffset" values="0;180" dur="12s" repeatCount="indefinite"/>
-    </path>
-  </g>
+  <path d="M48 356 C260 292 420 382 640 318 S1010 238 1152 292" fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-opacity="0.55" stroke-dasharray="8 13" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-210" dur="10s" repeatCount="indefinite"/>
+  </path>
 
   <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
-    <g transform="translate(64 52)">
-      <rect width="238" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
-      <circle cx="22" cy="18" r="5" fill="#34d399">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    <text x="72" y="92" font-size="17" font-weight="800" letter-spacing="4" fill="#7dd3fc">MD. MEAHADI HASAN</text>
+    <text x="70" y="176" font-size="76" font-weight="850" letter-spacing="-2" fill="#f8fafc">Technology</text>
+    <text x="70" y="252" font-size="76" font-weight="850" letter-spacing="-2" fill="url(#accent)">Enthusiast</text>
+    <text x="72" y="310" font-size="27" font-weight="700" fill="#e2e8f0">AI  ·  Full-Stack Development  ·  Cybersecurity</text>
+    <text x="72" y="352" font-size="21" fill="#a8b3c7">Practical products for everyday problems in Bangladesh.</text>
+
+    <g transform="translate(858 72)">
+      <rect width="270" height="276" rx="34" fill="#0f172a" fill-opacity="0.76" stroke="#fff" stroke-opacity="0.16"/>
+      <circle cx="135" cy="104" r="66" fill="none" stroke="url(#accent)" stroke-width="3" stroke-dasharray="10 12">
+        <animateTransform attributeName="transform" type="rotate" from="0 135 104" to="360 135 104" dur="24s" repeatCount="indefinite"/>
       </circle>
-      <text x="38" y="23" font-size="13" font-weight="700" letter-spacing="2.4" fill="#dbeafe">BUILDING IN PUBLIC</text>
-    </g>
-
-    <text x="64" y="154" font-size="64" font-weight="850" letter-spacing="-1.6" fill="#f8fafc">Md. Meahadi Hasan</text>
-    <text x="66" y="202" font-size="34" font-weight="800" fill="url(#accent)">Technology Enthusiast</text>
-    <text x="66" y="242" font-size="21" font-weight="650" fill="#cbd5e1">AI  •  Full-Stack Development  •  Cybersecurity</text>
-    <text x="66" y="284" font-size="18" fill="#94a3b8">Building practical AI and web products for everyday life in Bangladesh.</text>
-
-    <g transform="translate(66 310)" font-size="14" font-weight="700">
-      <rect width="154" height="34" rx="17" fill="#082f49" fill-opacity="0.72" stroke="#22d3ee" stroke-opacity="0.45"/>
-      <text x="77" y="22" text-anchor="middle" fill="#a5f3fc">B.Sc. CSE · PUB</text>
-      <rect x="168" width="176" height="34" rx="17" fill="#1e1b4b" fill-opacity="0.72" stroke="#818cf8" stroke-opacity="0.5"/>
-      <text x="256" y="22" text-anchor="middle" fill="#c7d2fe">NASA Space Apps 2026</text>
-      <rect x="358" width="190" height="34" rx="17" fill="#052e22" fill-opacity="0.72" stroke="#34d399" stroke-opacity="0.45"/>
-      <text x="453" y="22" text-anchor="middle" fill="#a7f3d0">WordPress Contributor</text>
-    </g>
-
-    <g transform="translate(820 58)" filter="url(#softShadow)">
-      <rect width="316" height="264" rx="28" fill="#0f172a" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.16"/>
-      <rect x="24" y="24" width="268" height="1" fill="#ffffff" fill-opacity="0.1"/>
-      <circle cx="42" cy="42" r="6" fill="#fb7185"/>
-      <circle cx="64" cy="42" r="6" fill="#fbbf24"/>
-      <circle cx="86" cy="42" r="6" fill="#34d399"/>
-      <text x="24" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#94a3b8">const focus = [</text>
-      <text x="48" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#67e8f9">'AI products',</text>
-      <text x="48" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#a5b4fc">'full-stack tools',</text>
-      <text x="48" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#6ee7b7">'community impact'</text>
-      <text x="24" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#94a3b8">];</text>
-      <rect x="24" y="228" width="268" height="8" rx="4" fill="#1e293b"/>
-      <rect x="24" y="228" width="190" height="8" rx="4" fill="url(#accent)">
-        <animate attributeName="width" values="150;238;190" dur="6s" repeatCount="indefinite"/>
+      <text x="135" y="126" text-anchor="middle" font-size="54" font-weight="850" fill="#f8fafc">MH</text>
+      <text x="135" y="214" text-anchor="middle" font-size="17" font-weight="800" letter-spacing="2.5" fill="#cbd5e1">BUILD · LEARN · SHIP</text>
+      <rect x="48" y="238" width="174" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="48" y="238" width="118" height="7" rx="3.5" fill="url(#accent)">
+        <animate attributeName="width" values="92;158;118" dur="6s" repeatCount="indefinite"/>
       </rect>
     </g>
   </g>
-
-  <rect x="1" y="1" width="1198" height="378" rx="33" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+  <rect x="1" y="1" width="1198" height="418" rx="35" fill="none" stroke="#fff" stroke-opacity="0.14"/>
 </svg>
