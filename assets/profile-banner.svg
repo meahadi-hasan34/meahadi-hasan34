@@ -41,7 +41,7 @@
     <text x="70" y="176" font-size="76" font-weight="850" letter-spacing="-2" fill="#f8fafc">Technology</text>
     <text x="70" y="252" font-size="76" font-weight="850" letter-spacing="-2" fill="url(#accent)">Enthusiast</text>
     <text x="72" y="310" font-size="27" font-weight="700" fill="#e2e8f0">AI  ·  Full-Stack Development  ·  Cybersecurity</text>
-    <text x="72" y="352" font-size="21" fill="#a8b3c7">Practical products for everyday problems in Bangladesh.</text>
+    <text x="72" y="352" font-size="21" fill="#a8b3c7">Practical products for people everywhere.</text>
 
     <g transform="translate(858 72)">
       <rect width="270" height="276" rx="34" fill="#0f172a" fill-opacity="0.76" stroke="#fff" stroke-opacity="0.16"/>

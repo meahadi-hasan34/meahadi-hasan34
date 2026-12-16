@@ -5,7 +5,7 @@
 
 # Md. Meahadi Hasan
 
-**Final-year CSE student building practical AI and full-stack products for everyday problems in Bangladesh.**
+**Final-year CSE student building practical AI and full-stack products for people everywhere.**
 
 Bangladesh · B.Sc. in Computer Science & Engineering (8th semester), Pundra University of Science & Technology
 
