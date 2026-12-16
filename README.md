@@ -13,7 +13,7 @@
 
 | Project | What it is | Live |
 |---|---|---|
-| **FileForge BD** | All-in-one file toolkit — 32 free PDF, image & document tools with AI enhancement, in your browser | [fileforge-bd.vercel.app](https://fileforge-bd.vercel.app) |
+| **FileForge BD** | All-in-one file toolkit — 43 free PDF, image & document tools with AI enhancement, in your browser | [fileforge-bd.vercel.app](https://fileforge-bd.vercel.app) |
 | **Mess Manager BD** | Mess meal count, bazar cost, fixed costs, auto meal-rate & monthly bills | [mess-manager-bd.vercel.app](https://mess-manager-bd.vercel.app) |
 | **PotatoCare AI** | Potato leaf disease classification portal (thesis project) | [potatocare-ai.vercel.app](https://potatocare-ai.vercel.app) |
 
