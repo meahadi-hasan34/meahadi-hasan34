@@ -90,6 +90,27 @@ A Bengali-first portal connected to my final-year thesis on deep-learning potato
 - ⚡ Making everyday web tools faster, clearer and more useful
 - 🔐 Learning cybersecurity through authorised, hands-on lab work
 
+## 📈 GitHub Contributions
+
+<p align="center">
+  <img alt="GitHub contribution streak for meahadi-hasan34" src="https://streak-stats.demolab.com/?user=meahadi-hasan34&theme=dark&hide_border=true&background=0B1226&ring=818CF8&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&timezone=Asia%2FDhaka" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/meahadi-hasan34?tab=overview"><img alt="Contribution activity" src="https://img.shields.io/badge/Contribution%20activity-View%20on%20GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
 ## 🤝 Connect
 
-[meahadihasan.blog](https://meahadihasan.blog) · [LinkedIn](https://www.linkedin.com/in/md-meahadi-hasan) · [WordPress.org](https://profiles.wordpress.org/meahadi) · [Kaggle](https://www.kaggle.com/meahadihasan) · [Facebook](https://www.facebook.com/me.meahadihasan) · [meahadi.hasan24@gmail.com](mailto:meahadi.hasan24@gmail.com)
+<p align="center">
+  <a href="https://meahadihasan.blog"><img alt="Blog" src="https://img.shields.io/badge/Blog-0f766e?style=for-the-badge&logo=rss&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/md-meahadi-hasan"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://profiles.wordpress.org/meahadi"><img alt="WordPress.org" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" /></a>
+  <a href="https://www.kaggle.com/meahadihasan"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
+  <a href="https://www.facebook.com/me.meahadihasan"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="mailto:meahadi.hasan24@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+---
+
+<p align="center">Made with ❤️ by <a href="https://meahadihasan.blog">Meahadi Hasan</a></p>
