@@ -93,7 +93,7 @@ A Bengali-first portal connected to my final-year thesis on deep-learning potato
 ## 📈 GitHub Contributions
 
 <p align="center">
-  <img alt="GitHub contribution streak for meahadi-hasan34" src="https://streak-stats.demolab.com/?user=meahadi-hasan34&theme=dark&hide_border=true&background=0B1226&ring=818CF8&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&timezone=Asia%2FDhaka" width="100%" />
+  <img alt="GitHub contribution streak for meahadi-hasan34" src="https://streak-stats.demolab.com/?user=meahadi-hasan34&theme=dark&hide_border=true&background=0B1226&ring=818CF8&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&timezone=Asia%2FDhaka" width="720" />
 </p>
 
 <p align="center">
