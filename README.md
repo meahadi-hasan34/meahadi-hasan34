@@ -18,6 +18,10 @@ Bangladesh · B.Sc. in Computer Science & Engineering (8th semester), Pundra Uni
   <a href="mailto:meahadi.hasan24@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=meahadi-hasan34&label=Profile%20views&color=0B1226&style=for-the-badge&abbreviated=true" />
+</p>
+
 I build bilingual web applications for people who work in Bengali and English, apply computer vision to agricultural research, and contribute to WordPress localisation. I care about products that are complete, understandable and useful to real people — with clean interfaces, honest limits and privacy-conscious design.
 
 <p align="center">
