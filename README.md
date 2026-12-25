@@ -5,9 +5,9 @@
 
 # Md. Meahadi Hasan
 
-**Final-year CSE student building practical AI and full-stack products that solve real-world problems.**
+**Building practical AI and full-stack products that solve real-world problems.**
 
-Bangladesh · B.Sc. in Computer Science & Engineering (8th semester), Pundra University of Science & Technology
+Bangladesh · B.Sc. in Computer Science & Engineering, Pundra University of Science & Technology
 
 <p align="center">
   <a href="https://meahadihasan.blog"><img alt="Blog" src="https://img.shields.io/badge/Blog-0f766e?style=for-the-badge&logo=rss&logoColor=white" /></a>
@@ -52,13 +52,20 @@ A mess-management web app for meals, bazar costs, fixed costs, deposits, meal ra
 
 ### 🥔 [PotatoCare AI](https://potatocare-ai.vercel.app)
 
-A Bengali-first portal connected to my final-year thesis on deep-learning potato leaf disease classification and field-based evaluation.
+A Bengali-first portal connected to my thesis research on deep-learning potato leaf disease classification and field-based evaluation.
 
 ![PotatoCare AI live status](https://img.shields.io/website?url=https%3A%2F%2Fpotatocare-ai.vercel.app&label=live&style=flat-square)  
 <sub>Deep Learning · Computer Vision · Research</sub>
 
 ## 🌐 More live apps
 
+- 🕌 **[Mosque & Janaza Notifier](https://mosque-janaza-notifier.vercel.app)** — prayer times, jamaat and janaza notices, nearby mosques and reminders for communities across Bangladesh.
+- 📚 **[মুক্ত বইঘর (Mukto Boighor)](https://mukto-boighor.vercel.app)** — a legal digital library with rights-cleared Bangla and English books to read online.
+- 🧑‍🏫 **[Tutor Khujo](https://tutor-khujo.vercel.app)** — find and contact home tutors, with reviewed listings.
+- 🏍️ **[Bike Care Reminder](https://bike-care-reminder.vercel.app)** — maintenance and service reminders for motorcycle owners.
+- ✂️ **[Darzi Measurement Keeper](https://darzi-measurement-keeper.vercel.app)** — customers, measurements, orders and dues for tailors.
+- 🗂️ **[Sarkari Kagoj Guide](https://sarkari-kagoj-guide.vercel.app)** — step-by-step guides for Bangladeshi government documents and services, from verified official sources.
+- 💼 **[Portfolio](https://meahadi-hasan-portfolio.vercel.app)** — my professional portfolio, in English and Bengali.
 - 🗂️ **[FileNova Studio](https://filenova-studio.vercel.app)** — bilingual browser workspace for PDF, image and document workflows, including batch processing.
 - 🛡️ **[ScamGuard BD](https://scamguard-bd.vercel.app)** — helps people spot warning signs in suspicious messages, links, screenshots and QR codes, in Bengali and English.
 - 🛰️ **[AstroByte Health Monitor](https://astrobyte-health-monitor.vercel.app)** — Team AstroByte's NASA Space Apps 2026 prototype with rule-based crew-health alerts from simulated readings.
@@ -68,7 +75,7 @@ A Bengali-first portal connected to my final-year thesis on deep-learning potato
 
 ## 🔬 Research & open source
 
-- 🥔 **Potato leaf disease classification** — my undergraduate research studies how image source and field conditions affect classification of early blight, late blight and healthy potato leaves, using a hybrid custom CNN + VGG16 model. [Try PotatoCare AI](https://potatocare-ai.vercel.app)
+- 🥔 **Potato leaf disease classification** — my research studies how image source and field conditions affect classification of early blight, late blight, bacterial disease, virus and healthy potato leaves, using a hybrid custom CNN + VGG16 model. [Try PotatoCare AI](https://potatocare-ai.vercel.app)
 - 🔢 **Shift-robust digit classification** — a published Kaggle notebook and reproducible evaluation of how one-pixel shifts affect handwritten digit recognition. [Kaggle profile](https://www.kaggle.com/meahadihasan)
 - 🌍 **WordPress contribution** — Bengali localisation and Photo Directory contributions through the WordPress Credits Program; featured by WordCamp Central. [WordPress.org profile](https://profiles.wordpress.org/meahadi)
 
@@ -76,7 +83,7 @@ A Bengali-first portal connected to my final-year thesis on deep-learning potato
 
 - 🚀 **NASA Space Apps Challenge 2026** — Team Leader of **Team AstroByte**; completed the global submission and received the **Galactic Problem Solver** certificate.
 - 🌐 **WordPress Credits** — completed November 2026; featured by **WordCamp Central** for Bengali translation and community contribution.
-- 🎓 **Final-year thesis** — *Hybrid CNN-Based Potato Leaf Disease Classification Using Multi-Source Images and Field-Based Evaluation.*
+- 🎓 **Thesis research** — *Hybrid CNN-Based Potato Leaf Disease Classification Using Multi-Source Images and Field-Based Evaluation.*
 
 ## 🛠️ What I work with
 
@@ -90,7 +97,7 @@ A Bengali-first portal connected to my final-year thesis on deep-learning potato
 
 ## 🎯 Current focus
 
-- 🎓 Completing my final-year thesis and improving PotatoCare AI
+- 🥔 Improving PotatoCare AI and continuing applied AI research
 - ⚡ Making everyday web tools faster, clearer and more useful
 - 🔐 Learning cybersecurity through authorised, hands-on lab work
 
