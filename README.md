@@ -65,7 +65,7 @@ A Bengali-first portal connected to my thesis research on deep-learning potato l
 - 🏍️ **[Bike Care Reminder](https://bike-care-reminder.vercel.app)** — maintenance and service reminders for motorcycle owners.
 - ✂️ **[Darzi Measurement Keeper](https://darzi-measurement-keeper.vercel.app)** — customers, measurements, orders and dues for tailors.
 - 🗂️ **[Sarkari Kagoj Guide](https://sarkari-kagoj-guide.vercel.app)** — step-by-step guides for Bangladeshi government documents and services, from verified official sources.
-- 💼 **[Portfolio](https://meahadi-hasan-portfolio.vercel.app)** — my professional portfolio, in English and Bengali.
+- 💼 **[Portfolio](https://meahadihasan.vercel.app)** — my professional portfolio, in English and Bengali.
 - 🗂️ **[FileNova Studio](https://filenova-studio.vercel.app)** — bilingual browser workspace for PDF, image and document workflows, including batch processing.
 - 🛡️ **[ScamGuard BD](https://scamguard-bd.vercel.app)** — helps people spot warning signs in suspicious messages, links, screenshots and QR codes, in Bengali and English.
 - 🛰️ **[AstroByte Health Monitor](https://astrobyte-health-monitor.vercel.app)** — Team AstroByte's NASA Space Apps 2026 prototype with rule-based crew-health alerts from simulated readings.
